@@ -1,0 +1,68 @@
+{
+	"nav": {
+		"about": "Men haqimda",
+		"work": "Tajriba",
+		"contact": "Aloqa"
+	},
+	"hero": {
+		"greeting": "Salom, men",
+		"name": "Ibrohim",
+		"subtitle1": "Web3 tizimlarini yarataman,",
+		"subtitle2": "kripto birjalar va blokcheyn infratuzilmasi."
+	},
+	"about": {
+		"subText": "Kirish",
+		"headText": "Umumiy ko'rinish.",
+		"bio": "Men blokcheyn texnologiyalari va Web3 infratuzilmasiga ixtisoslashgan fullstack dasturchiman. NestJS, React va Node.js bo'yicha tajribam bilan kengaytiriladigan kriptovalyuta birjalari, to'lov tizimlari va real vaqt monitoring yechimlarini yarataman. Past darajadagi blokcheyn integratsiyalaridan (BTC, ETH, USDT, TRX, LTC) RabbitMQ va PostgreSQL bilan yuqori darajadagi mikroservis arxitekturasigacha — minglab tranzaksiyalarni ishonchli qayta ishlaydigan production tizimlarini yarataman.",
+		"service_backend": "Backend dasturchi",
+		"service_web3": "Web3 / Blokcheyn",
+		"service_mobile": "Mobil dasturchi",
+		"service_fullstack": "Fullstack dasturchi"
+	},
+	"experience": {
+		"subText": "Hozirgacha nima qildim",
+		"headText": "Ish tajribasi."
+	},
+	"tech": {
+		"subText": "Men ishlaydigan texnologiyalar",
+		"headText": "Texnologiyalar."
+	},
+	"works": {
+		"subText": "Mening ishlarim",
+		"headText": "Loyihalar.",
+		"intro": "Ushbu loyihalar mening ko'nikmalarimni real ilovalar orqali namoyish etadi. Har biri mening texnik tajribamning turli jihatlarini ko'rsatadi, blokcheyn integratsiyalaridan fullstack veb-ishlab chiqishgacha."
+	},
+	"feedbacks": {
+		"subText": "Boshqalar nima deydi",
+		"headText": "Fikrlar."
+	},
+	"contact": {
+		"subText": "Bog'laning",
+		"headText": "Aloqa.",
+		"telegram": "Telegram",
+		"nameLabel": "Ismingiz",
+		"namePlaceholder": "Ismingiz nima?",
+		"emailLabel": "Emailingiz",
+		"emailPlaceholder": "Emailingiz nima?",
+		"messageLabel": "Xabaringiz",
+		"messagePlaceholder": "Nima demoqchisiz?",
+		"send": "Yuborish",
+		"sending": "Yuborilmoqda...",
+		"successAlert": "Rahmat, imkon qadar tezroq javob beraman",
+		"errorAlert": "Xatolik yuz berdi."
+	},
+	"projectDetail": {
+		"notFound": "Loyiha topilmadi",
+		"goBack": "Bosh sahifaga qaytish",
+		"backToProjects": "Loyihalarga qaytish",
+		"aboutProject": "Loyiha haqida",
+		"whatIDid": "Nima qildim",
+		"screenshots": "Skrinshotlar",
+		"techStack": "Texnologiyalar",
+		"links": "Havolalar",
+		"sourceCode": "Manba kodi",
+		"liveWebsite": "Veb-sayt",
+		"privateProject": "Shaxsiy / ichki loyiha",
+		"myRole": "Mening rolim"
+	}
+}

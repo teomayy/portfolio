@@ -1,0 +1,68 @@
+{
+  "nav": {
+    "about": "About",
+    "work": "Work",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Ibrohim",
+    "subtitle1": "Building Web3 systems,",
+    "subtitle2": "crypto exchanges & blockchain infrastructure."
+  },
+  "about": {
+    "subText": "Introduction",
+    "headText": "Overview.",
+    "bio": "I'm a full-stack developer specializing in blockchain technologies and Web3 infrastructure. With expertise in NestJS, React, and Node.js, I build scalable cryptocurrency exchange platforms, payment systems, and real-time monitoring solutions. From low-level blockchain integrations (BTC, ETH, USDT, TRX, LTC) to high-level microservice architecture with RabbitMQ and PostgreSQL — I deliver production-grade systems that handle thousands of transactions reliably.",
+    "service_backend": "Backend Developer",
+    "service_web3": "Web3 / Blockchain",
+    "service_mobile": "Mobile Developer",
+    "service_fullstack": "Full Stack Developer"
+  },
+  "experience": {
+    "subText": "What I have done so far",
+    "headText": "Work Experience."
+  },
+  "tech": {
+    "subText": "Technologies I work with",
+    "headText": "Tech Stack."
+  },
+  "works": {
+    "subText": "My work",
+    "headText": "Projects.",
+    "intro": "These projects showcase my skills through real-world applications. Each one demonstrates different aspects of my technical expertise, from blockchain integrations to full-stack web development."
+  },
+  "feedbacks": {
+    "subText": "What others say",
+    "headText": "Testimonials."
+  },
+  "contact": {
+    "subText": "Get in touch",
+    "headText": "Contact.",
+    "telegram": "Telegram",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "What's your name?",
+    "emailLabel": "Your Email",
+    "emailPlaceholder": "What's your email?",
+    "messageLabel": "Your Message",
+    "messagePlaceholder": "What do you want to say?",
+    "send": "Send",
+    "sending": "Sending...",
+    "successAlert": "Thank you, I will get to you as soon as possible",
+    "errorAlert": "Something went wrong."
+  },
+  "projectDetail": {
+    "notFound": "Project not found",
+    "goBack": "Go back home",
+    "backToProjects": "Back to projects",
+    "aboutProject": "About the project",
+    "whatIDid": "What I did",
+    "screenshots": "Screenshots",
+    "techStack": "Tech Stack",
+    "links": "Links",
+    "sourceCode": "Source Code",
+    "liveWebsite": "Live Website",
+    "privateProject": "Private / internal project",
+    "myRole": "My Role"
+  }
+}
